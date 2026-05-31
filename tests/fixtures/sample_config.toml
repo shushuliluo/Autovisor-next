@@ -1,0 +1,18 @@
+[browser]
+channel = "chrome"
+executable_path = ""
+headless = false
+
+[course]
+urls = [
+    "https://studyvideoh5.zhihuishu.com/course/12345",
+    "https://hike.zhihuishu.com/course/67890",
+]
+limit_max_time = 30
+sound_off = true
+
+[plugins.zhihuishu]
+username = "testuser"
+password = "testpass"
+limit_speed = 1.5
+enable_auto_captcha = false

@@ -1,0 +1,13 @@
+build/
+dist/
+res/*
+!res/stealth.min.js
+.obsidian/
+.idea/
+__pycache__/
+.vscode/
+.venv/
+captcha/
+logs/
+./preview/*
+.playwright-mcp/

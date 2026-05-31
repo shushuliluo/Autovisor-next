@@ -1,0 +1,39 @@
+# Autovisor 配置文件
+# 使用 TOML 格式: https://toml.io/
+
+[browser]
+# 浏览器类型: "chrome" 或 "edge"
+channel = "edge"
+# 浏览器可执行文件路径 (留空使用系统默认)
+executable_path = ""
+# 是否无头模式 (true = 不显示浏览器窗口)
+headless = false
+
+[course]
+# 课程链接列表
+urls = [
+    # "https://wisdom-mooc.zhihuishu.com/study/index",
+    "https://mooc1.chaoxing.com/mycourse/studentstudy",
+]
+# 每门课程最长学习时长 (分钟, 0 = 不限制)
+limit_max_time = 0
+# 是否静音 (true = 静音)
+sound_off = true
+
+[plugins.zhihuishu]
+# 智慧树账号 (留空则手动登录)
+username = ""
+password = ""
+# 播放倍速 (最大 1.8, 平台限制)
+limit_speed = 1.8
+# 是否启用自动滑块验证 (暂未实现)
+enable_auto_captcha = false
+
+[plugins.chaoxing]
+# 超星学习通账号 (留空则手动登录)
+username = ""
+password = ""
+# 播放倍速
+limit_speed = 1.0
+# 绝对超时秒数 (安全兜底, 正常由进度停滞检测控制超时)
+max_wait_seconds = 3600
